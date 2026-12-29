@@ -1,0 +1,22 @@
+.badge {
+  flex-shrink: 0;
+  width: 72px;
+  height: 24px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.badge-normal {
+  background: #00d41f;
+}
+
+.badge-middle {
+  background: #ffc300;
+}
+
+.badge-high {
+  background: #ff0000;
+}

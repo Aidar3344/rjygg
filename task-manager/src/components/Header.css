@@ -1,0 +1,30 @@
+.header {
+  padding: 50px 20px 80px;
+}
+
+.header-nav {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  font-size: 20px;
+}
+
+.header-nav a {
+  padding-bottom: 4px;
+  border-bottom: 4px solid transparent;
+}
+
+.header-nav a.active {
+  border-bottom-color: var(--blue);
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 30px 20px 40px;
+  }
+
+  .header-nav {
+    gap: 32px;
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,62 @@
+.task-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px 100px;
+}
+
+.task-form input,
+.task-form select {
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  padding: 0 24px;
+  border: 2px solid #000;
+  border-radius: 25px;
+  background-color: #fff;
+  font-size: 16px;
+}
+
+.task-form input::placeholder,
+.task-form select:invalid {
+  color: #6b6b6b;
+}
+
+.task-form select {
+  appearance: none;
+  padding-right: 48px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='black' stroke-width='2.5'%3E%3Cpath d='M1 1l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 22px center;
+}
+
+.task-form option {
+  color: #000;
+}
+
+.task-form button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 195px;
+  height: 50px;
+  border: 2px solid #000;
+  border-radius: 25px;
+  background: #53b4ff;
+  font-size: 18px;
+}
+
+.task-form button:hover {
+  background: #7cc6ff;
+}
+
+@media (max-width: 1100px) {
+  .task-form {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 800px) {
+  .task-form {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
